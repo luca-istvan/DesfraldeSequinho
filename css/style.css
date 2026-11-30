@@ -423,6 +423,19 @@ h1 em {
     border-radius: 13px;
     background: #e5eef4;
 }
+.buy-button{
+    text-align: center;
+    box-align: center;
+    max-width: 220px;
+    display: center;
+    align-items: center;
+    gap: 50px;
+    margin: 30px auto 0;
+    padding: 24px 24px;
+    border-radius: 13px;
+    background: #31663F;
+    text-decoration: #e5eef4;
+}
 .callout-mark {
     color: var(--blue-deep);
     font-family: var(--serif);
