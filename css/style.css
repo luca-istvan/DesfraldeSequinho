@@ -433,8 +433,8 @@ h1 em {
     margin: 30px auto 0;
     padding: 24px 24px;
     border-radius: 13px;
-    background: #31663F;
-    text-decoration: #e5eef4;
+    background: #405563;
+    color: #fff;
 }
 .callout-mark {
     color: var(--blue-deep);
